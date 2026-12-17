@@ -216,7 +216,7 @@ Mentor:  <a href="https://zhiqic.github.io/homepage/index.html" style="color: #0
   * <a href="https://arxiv.org/abs/2402.14279" style="color: #009B8B; text-decoration: none;">Mitigating the Linguistic Gap with Phonemic Representations for Robust Cross-lingual Transfer</a>, EMNLP 2024 Workshop
 
 ## Misc
-🍁 Outside of research, I am very seriously leveling my **Wizard (Ice/Lightning)** ❄️⚡ in <a href="https://www.nexon.com/mscw" style="color: #009B8B; text-decoration:none">**Global MapleStory Classic World**</a>. My character name is **ICML**, and yes, it got accepted. If you play too, send me a friend request!
+🍁 Outside of research, I am very seriously leveling my **Wizard (Ice/Lightning)** ❄️⚡ in <a href="https://www.nexon.com/mscw" style="color: #009B8B; text-decoration:none">**Global MapleStory Classic World**</a>. My character name is **ICML**, and yes, it got accepted. If you play too, send me a friend request on the **Windia** server!
 
 <!--
 ## Academic Services 
