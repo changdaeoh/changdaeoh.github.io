@@ -8,12 +8,23 @@ redirect_from:
   - /about.html
 ---
 
-I am a Ph.D. student in the Department of Computer Sciences at the **University of Wisconsin--Madison**, advised by Prof. <a href="https://pages.cs.wisc.edu/~sharonli/" style="color: #009B8B; text-decoration:none">**Sharon Li**</a>. During my Ph.D., I was a Research Scientist intern at **Meta Superintelligence Labs** (Summer 2026), working with <a href="https://vickizeng.com/" style="color: #009B8B; text-decoration:none">**Qi Zeng**</a>. Previously, I earned my M.S. degree in AI from the **University of Seoul**, where I was advised by Prof. <a href="https://scholar.google.com/citations?user=HWxRii4AAAAJ&hl=ko&oi=ao" style="color: #009B8B; text-decoration:none">**Kyungwoo Song**</a> and Prof. <a href="https://scholar.google.com/citations?user=wc_MQkoAAAAJ&hl=ko&oi=ao" style="color: #009B8B; text-decoration:none">**Jiyoung Jung**</a>. I also had the opportunity to work with <a href="https://zhiqic.github.io/homepage/index.html" style="color: #009B8B; text-decoration:none">**Zhi-Qi Cheng**</a>, <a href="https://scholar.google.co.uk/citations?user=Py54GcEAAAAJ&hl=en" style="color: #009B8B; text-decoration:none">**Alexander Hauptmann**</a>, and <a href="https://www.cs.cmu.edu/~dmortens/" style="color: #009B8B; text-decoration:none">**David Mortensen**</a> during a visiting period at **Carnegie Mellon University**, and with <a href="https://scholar.google.com/citations?user=jcP7m1QAAAAJ&hl=en" style="color: #009B8B; text-decoration:none">**Dongyoon Han**</a> and <a href="https://scholar.google.com/citations?user=o0qtjzYAAAAJ&hl=en" style="color: #009B8B; text-decoration:none">**Sangdoo Yun**</a> during my internship at **NAVER AI Lab**.
+I am a PhD candidate in the Department of Computer Sciences at the **University of Wisconsin--Madison**, advised by Prof. <a href="https://pages.cs.wisc.edu/~sharonli/" style="color: #009B8B; text-decoration:none">**Sharon Li**</a>. During my PhD, I was a Research Scientist intern at **Meta Superintelligence Labs**, working with <a href="https://vickizeng.com/" style="color: #009B8B; text-decoration:none">**Qi Zeng**</a>.
+
+<!-- 
+Previously, I earned my M.S. degree in AI from the **University of Seoul**, where I was advised by Prof. <a href="https://scholar.google.com/citations?user=HWxRii4AAAAJ&hl=ko&oi=ao" style="color: #009B8B; text-decoration:none">**Kyungwoo Song**</a> and Prof. <a href="https://scholar.google.com/citations?user=wc_MQkoAAAAJ&hl=ko&oi=ao" style="color: #009B8B; text-decoration:none">**Jiyoung Jung**</a>. I also had the opportunity to work with <a href="https://zhiqic.github.io/homepage/index.html" style="color: #009B8B; text-decoration:none">**Zhi-Qi Cheng**</a>, <a href="https://scholar.google.co.uk/citations?user=Py54GcEAAAAJ&hl=en" style="color: #009B8B; text-decoration:none">**Alexander Hauptmann**</a>, and <a href="https://www.cs.cmu.edu/~dmortens/" style="color: #009B8B; text-decoration:none">**David Mortensen**</a> during a visiting period at **Carnegie Mellon University**, and with <a href="https://scholar.google.com/citations?user=jcP7m1QAAAAJ&hl=en" style="color: #009B8B; text-decoration:none">**Dongyoon Han**</a> and <a href="https://scholar.google.com/citations?user=o0qtjzYAAAAJ&hl=en" style="color: #009B8B; text-decoration:none">**Sangdoo Yun**</a> during my internship at **NAVER AI Lab**.
 
 I am broadly interested in machine learning fundamentals and trustworthy AI. Recently, I have been focusing on uncertainty quantification, reward modeling, post-training, and test-time scaling of (multimodal) LLM agents.
+-->
+
+I work toward reliable agentic AI at scale, focusing on monitoring, diagnosing, and training LLM agents. Recently, I have been working on uncertainty quantification, post-training evaluation, and recursive self-improvement of agents.
  
 
 ## News
+
+<div class="news-box" markdown="1" tabindex="0" role="region" aria-label="News">
+
+`Dec 2026` Two papers, including <a href="https://changdaeoh.github.io/sharpening-tax/" style="color: #009B8B; text-decoration:none">**Sharpening Tax**</a>, got accepted to <a href="https://iclr.cc/" style="color: #009B8B; text-decoration:none">**ICLR 2027**</a>! See you in San Francisco 🌉 \\
+`Nov 2026` I passed my PhD Qualifying Exam and am now a PhD candidate! 😊 \\
 `Oct 2026` Will give a short talk at a workshop at the <a href="https://simons.berkeley.edu/workshops/trustworthy-ai-hallucinations-reliable-autonomy/schedule#simons-tabs" style="color: #009B8B; text-decoration:none">**Simons Institute for the Theory of Computing @ UC Berkeley**</a>.\\
 `Sep 2026` Two papers, including <a href="https://arxiv.org/abs/2606.26080" style="color: #009B8B; text-decoration:none">**Progress Advantage**</a>, got accepted to <a href="https://neurips.cc/" style="color: #009B8B; text-decoration:none">**NeurIPS 2026**</a>. \\
 `Jul 2026` <a href="https://arxiv.org/abs/2602.05073" style="color: #009B8B; text-decoration: none;">**AgentUQ**</a> and <a href="https://arxiv.org/abs/2606.26080" style="color: #009B8B; text-decoration:none">**Progress Advantage**</a> were covered at the <a href="https://www.youtube.com/watch?v=VfuCUgFmroI" style="color: #009B8B; text-decoration: none;">**Cohere Lab in Conversation**</a> session. \\
@@ -25,6 +36,9 @@ I am broadly interested in machine learning fundamentals and trustworthy AI. Rec
 `Feb 2026` Will be interning for <a href="https://ai.meta.com/" style="color: #009B8B; text-decoration:none">**Meta Superintelligence Labs (PAR Team)**</a> this summer at Menlo Park, CA! \\
 `Jan 2026` Start collaboration with <a href="https://www.anl.gov/" style="color: #009B8B; text-decoration:none">**Argonne National Laboratory**</a> as a Visiting Student-Subcontractor! \\
 `Jan 2026` Three papers got accepted to <a href="https://iclr.cc/" style="color: #009B8B; text-decoration:none">**ICLR 2026**</a> with one <a href="https://openreview.net/forum?id=A4Us8jxVGq" style="color: #009B8B; text-decoration:none">**Oral presentation**</a>!
+
+</div>
+
 <!-- Sep 2025, Our <a href="https://arxiv.org/abs/2505.13946" style="color: #009B8B; text-decoration: none;">**Vittle**</a> paper got accepted to <a href="https://neurips.cc/" style="color: #009B8B; text-decoration:none">**NeurIPS 2025**</a> \\
 Jun 2025, Our <a href="https://arxiv.org/abs/2505.13946" style="color: #009B8B; text-decoration: none;">**Vittle**</a> paper got accepted to <a href="https://icml.cc/virtual/2025/workshop/39972" style="color: #009B8B; text-decoration:none">**ICML 2025 R2-FM workshop**</a> as an **Oral presentation** (6 out of 176)! \\
 May 2025, Selected as a **Top Reviewer** at <a href="https://icml.cc/" style="color: #009B8B; text-decoration:none">**ICML 2025**</a>! \\
@@ -45,7 +59,13 @@ See <a href="https://scholar.google.co.kr/citations?user=7oAZaVcAAAAJ" style="co
 <a href="https://changdaeoh.github.io/sharpening-tax/" style="color: #009B8B; text-decoration: none;">[project page]</a>
 <a href="https://github.com/changdaeoh/sharpening-tax" style="color: #009B8B; text-decoration: none;">[code]</a> 
 <a href="https://x.com/Changdae_Oh/status/2105852436602626399?s=20" style="color: #009B8B; text-decoration: none;">[X thread]</a> \\
-arXiv preprint, Oct 2026
+**ICLR 2027**
+
+- *OpenHalDet: A Unified Benchmark for Hallucination Detection across Diverse Generation Scenarios* \\
+Xinyi Li, Zhen Fang, Yongxin Deng, Jinyuan Luo, Hongnan Ma, <u>Changdae Oh</u>, Zijing Shi, Shanshan Ye, Hanchen Wang, Shu-Lin Chen, Yadan Luo, Mengyue Yang, Sean Du, Sharon Li, Ling Chen \\
+<a href="https://arxiv.org/abs/2606.06959" style="color: #009B8B; text-decoration: none;">[paper]</a>
+<a href="https://github.com/Nellie179/Hallucination-Detection" style="color: #009B8B; text-decoration: none;">[code]</a> \\
+**ICLR 2027**
 
 - *Neglected Free Lunch from Post-training: Progress Advantage for LLM Agents* \\
 <u>Changdae Oh</u>, Wendi Li, Seongheon Park, Samuel Yeh, Tanwi Mallick, Sharon Li \\
@@ -182,18 +202,21 @@ Feb. 2022
 
 ## Experience
 * *Research Scientist Intern*, **Meta Superintelligence Labs** \\
-Mentor: <a href="https://vickizeng.com/" style="color: #009B8B; text-decoration:none">**Qi Zeng**</a>, May. 2026 ~ Sep. 2026
-  * <a href="https://arxiv.org/abs/2610.01509" style="color: #009B8B; text-decoration: none;">Sharpening Tax in Post-Training</a>, arXiv preprint, Oct 2026
+Mentor: <a href="https://vickizeng.com/" style="color: #009B8B; text-decoration:none">**Qi Zeng**</a>, May 2026 ~ Sep. 2026
+  * <a href="https://arxiv.org/abs/2610.01509" style="color: #009B8B; text-decoration: none;">Sharpening Tax in Post-Training</a>, ICLR 2027
 * *Visiting Student-Subcontractor*, **Argonne National Laboratory** \\
 Mentor: <a href="https://tanwimallick.github.io/" style="color: #009B8B; text-decoration:none">**Tanwi Mallick**</a>, Feb. 2026 ~ May 2026
   * <a href="https://arxiv.org/abs/2606.26080" style="color: #009B8B; text-decoration: none;">Neglected Free Lunch from Post-training: Progress Advantage for LLM Agents</a>, NeurIPS 2026 
 * *Research Intern*, **NAVER AI Lab** \\
-Mentor: <a href="https://scholar.google.com/citations?user=jcP7m1QAAAAJ&hl=en" style="color: #009B8B; text-decoration:none">**Dongyoon Han**</a> and <a href="https://scholar.google.com/citations?user=o0qtjzYAAAAJ&hl=en" style="color: #009B8B; text-decoration:none">**Sangdoo Yun**</a>, Apr. 2023 ~ Aug. 2024
+Mentor: <a href="https://scholar.google.com/citations?user=jcP7m1QAAAAJ&hl=en" style="color: #009B8B; text-decoration:none">**Dongyoon Han**</a> and <a href="https://scholar.google.com/citations?user=o0qtjzYAAAAJ&hl=en" style="color: #009B8B; text-decoration:none">**Sangdoo Yun**</a>, Apr. 2024 ~ Aug. 2024
   * <a href="https://arxiv.org/abs/2410.03782" style="color: #009B8B; text-decoration: none;">DaWin: Training-free Dynamic Weight Interpolation for Robust Adaptation</a>, ICLR 2025
 * *Visiting Scholar*, **Carnegie Mellon University** \\
 Mentor:  <a href="https://zhiqic.github.io/homepage/index.html" style="color: #009B8B; text-decoration:none">**Zhi-Qi Cheng**</a>, Sep. 2023 ~ Feb. 2024 \\
   * <a href="https://arxiv.org/abs/2311.01723" style="color: #009B8B; text-decoration: none;">Towards Calibrated Robust Fine-Tuning of Vision-Language Models</a>, NeurIPS 2024
   * <a href="https://arxiv.org/abs/2402.14279" style="color: #009B8B; text-decoration: none;">Mitigating the Linguistic Gap with Phonemic Representations for Robust Cross-lingual Transfer</a>, EMNLP 2024 Workshop
+
+## Misc
+🍁 Outside of research, I am very seriously leveling my **Wizard (Ice/Lightning)** ❄️⚡ in <a href="https://www.nexon.com/mscw" style="color: #009B8B; text-decoration:none">**Global MapleStory Classic World**</a>. My character name is **ICML**, and yes, it got accepted. If you play too, send me a friend request!
 
 <!--
 ## Academic Services 
